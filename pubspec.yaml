@@ -1,0 +1,38 @@
+name: flutter_smart_form
+description: "Smart Flutter form package with async validation, server errors, and zero boilerplate."
+version: 0.1.0
+homepage: https://github.com/originehsan/flutter_smart_form
+repository: https://github.com/originehsan/flutter_smart_form
+issue_tracker: https://github.com/originehsan/flutter_smart_form/issues
+
+topics:
+  - forms
+  - validation
+  - state-management
+  - flutter
+  - dx
+
+environment:
+  sdk: ^3.0.0
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  characters: ^1.3.0
+  async: ^2.11.0
+  meta: ^1.9.0
+  email_validator: ^3.0.0
+  pinput: ^5.0.0
+  intl_phone_field: ^3.2.0
+  date_picker_plus: ^2.1.0
+  dropdown_search: ^6.0.1
+  mask_text_input_formatter: ^2.9.0
+  password_strength_checker: ^1.2.4
+  shared_preferences: ^2.3.0
+  connectivity_plus: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
